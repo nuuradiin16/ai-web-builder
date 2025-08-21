@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Web Builder - Home</title>
+<link rel="stylesheet" href="css/style.css">
+<style>
+body { background: linear-gradient(to right, #2c5364, #203a43, #0f2027); display:flex; justify-content:center; align-items:center; flex-direction:column; height:100vh; color:white; }
+.hero { text-align:center; z-index:1; position:relative; padding:2rem; }
+h1 { font-size:3rem; margin-bottom:1rem; animation: fadeDown 1s forwards 0.5s; }
+h2 { font-size:1.5rem; margin-bottom:2rem; animation: fadeDown 1s forwards 1s; }
+@keyframes fadeDown { 0% {opacity:0; transform:translateY(-20px);} 100% {opacity:1; transform:translateY(0);} }
+
+/* Social links */
+.social-links { margin-top:3rem; display:flex; justify-content:center; gap:1.5rem; }
+.social-links a { display:inline-block; width:50px; height:50px; background: rgba(255,255,255,0.2); border-radius:50%; color:white; font-size:1.5rem; line-height:50px; text-align:center; transition:0.3s; }
+.social-links a:hover { transform: translateY(-5px) scale(1.2); background: #4a90e2; color:#fff; }
+</style>
+</head>
+<body>
+<div class="hero">
+  <h1>🚀 Welcome to AI Web Builder</h1>
+  <h2>Create stunning websites with AI in minutes!</h2>
+  <button class="btn" onclick="goToLogin()">Get Started</button>
+
+  <div class="social-links">
+    <a href="https://facebook.com" target="_blank" title="Facebook">F</a>
+    <a href="https://youtube.com" target="_blank" title="YouTube">Y</a>
+    <a href="https://instagram.com" target="_blank" title="Instagram">I</a>
+  </div>
+</div>
+
+<script src="js/home.js"></script>
+</body>
+</html>

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Builder Dashboard</title>
+<link rel="stylesheet" href="css/style.css">
+<style>
+body{margin:0;font-family:'Segoe UI',sans-serif;background:#f0f2f5}
+header{background:#4a90e2;color:white;padding:1rem;text-align:center;font-size:1.5rem;font-weight:bold}
+.dashboard{display:flex;min-height:100vh}
+.sidebar{width:220px;background:#2c3e50;color:white;padding:1.5rem 1rem}
+.sidebar button{width:100%;margin:0.5rem 0;padding:0.7rem;border:none;background:#34495e;color:white;border-radius:6px;cursor:pointer;text-align:left}
+.sidebar button:hover{background:#4a90e2}
+.content{flex:1;padding:2rem;background:#fff;overflow-y:auto}
+h2{margin-bottom:1rem;color:#4a90e2}
+input,textarea{width:100%;padding:0.8rem;margin:0.5rem 0 1rem;border:1px solid #ccc;border-radius:8px}
+.btn{padding:0.7rem 1.3rem;border:none;border-radius:6px;background:#4a90e2;color:white;cursor:pointer}
+.btn:hover{background:#357ab8}
+.card{background:white;border-radius:10px;padding:1rem;margin:1rem 0;box-shadow:0 3px 8px rgba(0,0,0,0.1)}
+.card h3{margin:0 0 0.5rem;color:#2c3e50}
+.section{display:none}
+.active{display:block}
+iframe{width:100%;height:500px;border:1px solid #ccc;border-radius:8px;margin-top:1rem}
+</style>
+</head>
+<body>
+<header>🚀 AI Website Builder</header>
+<div class="dashboard">
+<div class="sidebar">
+<h3>Menu</h3>
+<button onclick="showSection('pages')">📄 Pages</button>
+<button onclick="showSection('posts')">📝 Posts</button>
+<button onclick="showSection('preview')">🌍 Preview Website</button>
+</div>
+<div class="content">
+<div id="pages" class="section active">
+<h2>Add Page</h2>
+<input type="text" id="pageTitle" placeholder="Page Title">
+<textarea id="pageContent" placeholder="Page Content"></textarea>
+<button class="btn" onclick="addPage()">Add Page</button>
+<div id="pagesList"></div>
+</div>
+<div id="posts" class="section">
+<h2>Add Blog Post</h2>
+<input type="text" id="postTitle" placeholder="Post Title">
+<textarea id="postContent" placeholder="Post Content"></textarea>
+<button class="btn" onclick="addPost()">Add Post</button>
+<div id="postsList"></div>
+</div>
+<div id="preview" class="section">
+<h2>Website Preview</h2>
+<iframe id="previewFrame"></iframe>
+<button class="btn" onclick="renderPreview()">🔄 Refresh Preview</button>
+</div>
+</div>
+</div>
+<script src="js/dashboard.js"></script>
+</body>
+</html>
